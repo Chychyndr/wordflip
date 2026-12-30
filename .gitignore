@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+models/
+voice-data/
+*.onnx
+*.onnx.json
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.wav
+*.pyc
